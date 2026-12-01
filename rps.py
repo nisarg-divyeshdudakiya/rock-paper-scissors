@@ -17,6 +17,7 @@ elif user_action == "rock":
     else:
         print("Paper covers rock! You lose.")
 elif user_action == "paper":
+    #paper beats rock
     if ai_action == "rock":
         print("Paper covers rock! You win!")
     else:
